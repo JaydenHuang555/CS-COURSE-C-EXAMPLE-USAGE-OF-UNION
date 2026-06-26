@@ -1,0 +1,15 @@
+[
+  {
+    "file": "calc.c",
+    "arguments": [
+      "/usr/sbin/gcc",
+      "calc.c",
+      "-Wall",
+      "-Wextra",
+      "-o",
+      "calc"
+    ],
+    "directory": "/home/jshizzle/projects/calc",
+    "output": "calc"
+  }
+]
